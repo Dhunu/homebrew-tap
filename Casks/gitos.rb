@@ -1,6 +1,6 @@
 cask "gitos" do
-  version "0.7.2"
-  sha256 "2b02954fb4f88da4b8b7ec01c3f6778f57713cf66fc0f6384e7c9aac8f49fe58"
+  version "0.7.3"
+  sha256 "f56277c54416894f98db4fb07fc0d47920738f112d1b90cdf71e47552038635c"
 
   url "https://github.com/Dhunu/gitOS/releases/download/v#{version}/GitOS-#{version}.dmg"
   name "GitOS"
